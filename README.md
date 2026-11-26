@@ -1,4 +1,4 @@
-The live link- https://bank-llhq.onrender.com/dashboard/
+The live link- https://bank-llhq.onrender.com/
 
 A simple bank project with
 - login/logout
